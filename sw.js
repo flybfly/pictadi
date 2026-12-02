@@ -1,7 +1,7 @@
-/* Pictadi 1.00 — fonctionnement hors ligne.
+/* Pictadi 1.01 — fonctionnement hors ligne.
    Tout est dans index.html (pictogrammes, polices) : l'application est mise en cache à l'installation.
    Pour publier une mise à jour : remplacer index.html puis changer VERSION ci-dessous. */
-const VERSION = "pictadi-1.00";
+const VERSION = "pictadi-1.01";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./icon-512-maskable.png", "./favicon-32.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
